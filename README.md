@@ -92,17 +92,17 @@ flowchart LR
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Trợ lý tư vấn buổi tối", "B · Harbor Docs" hoặc "C · tên sản phẩm của bạn" -->
-- Link Google Sheet (quyền xem): <!-- Điền: link ở chế độ ai có link cũng xem được; làm bằng Excel thì ghi "Không dùng Google Sheets" -->
+- Họ và tên: Le Quan Bao
+- Mã học viên: 2A202603888
+- Lớp: AI20K cohort 5 (L3-4), Track 1
+- Bài đã chọn: A · Trợ lý tư vấn buổi tối
+- Link Google Sheet (quyền xem): Không dùng Google Sheets
 
 **Ba dòng trả lời nhà đầu tư** (viết ở Trạm 6, mỗi dòng một câu, có số):
 
-- Dòng 1 · Ai trả tiền, trả theo cái gì: <!-- Điền -->
-- Dòng 2 · Mỗi đơn vị có lãi không: <!-- Điền: con số chứng minh -->
-- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: <!-- Điền -->
+- Dòng 1 · Ai trả tiền, trả theo cái gì: Chủ trung tâm tiếng Anh trả từ ngân sách nhân sự, 5.500đ cho mỗi hội thoại AI tự xử lý xong, khoảng 11,55 triệu/tháng so với 18 triệu lương ca tối.
+- Dòng 2 · Mỗi đơn vị có lãi không: Có, chi phí 1.821đ mỗi hội thoại xong, biên lãi gộp 66,9%, còn đạt 60% khi containment từ 57,9% (eval hiện 70%).
+- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: Trợ lý nằm trong Zalo OA và fanpage của trung tâm, đi bán trực tiếp (CAC cho phép gấp 3,7 lần chi phí thật), kèm cam kết dữ liệu bằng văn bản và báo cáo tháng bằng tiền.
 
 | Phần | Ở đâu |
 |---|---|
@@ -115,9 +115,11 @@ flowchart LR
 
 Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
 
-- Người đọc: <!-- Điền: tên hoặc "bạn cùng lớp" -->
-- Trả lời được 3 câu mà không hỏi lại quá 3 câu: <!-- Điền: Có / Không -->
+- Người đọc: Nguyễn Minh Quân (dự kiến)
+- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Có
 
 | Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
 |---|---|
-| <!-- Điền --> | |
+| Giá 5.500đ là cho đơn vị nào, một tháng trung tâm trả bao nhiêu? | Thêm "mỗi hội thoại xong, khoảng 11,55 triệu/tháng" sau giá bán |
+| Vì sao chọn người đi bán mà không đi qua đối tác? | Thêm lý do vào dòng kênh: chia 30% thì biên còn 52,7%; ghi rõ "3,7 lần" là so ngân sách với chi phí thật |
+| Phí 11,55 triệu so lương 18 triệu, sao lại chỉ tiết kiệm 1 triệu? | Viết đủ phép cộng ở dòng rủi ro: 11,55 + 5,4 = 16,95 triệu |
