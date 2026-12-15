@@ -92,9 +92,9 @@ flowchart LR
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: Le Quan Bao
+- Họ và tên: Lê Quân Bảo
 - Mã học viên: 2A202603888
-- Lớp: AI20K cohort 5 (L3-4), Track 1
+- Lớp: L3B - Track 1
 - Bài đã chọn: A · Trợ lý tư vấn buổi tối
 - Link Google Sheet (quyền xem): Không dùng Google Sheets
 
@@ -115,7 +115,7 @@ flowchart LR
 
 Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
 
-- Người đọc: Nguyễn Minh Quân (dự kiến)
+- Người đọc: Nguyễn Minh Quân
 - Trả lời được 3 câu mà không hỏi lại quá 3 câu: Có
 
 | Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
